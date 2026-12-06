@@ -29,6 +29,7 @@ micro:bit (gra) --[Radio 2,4 GHz]--> Bramka prowadzącego --[HTTPS POST]--> API 
                                                                                  ^
                                                                                  | [HTTPS GET]
                                                            Strona z rankingiem (WWW) & Wyświetlacz (Arduino)
+```
 ## Architektura systemu (C4)
 
 Plik źródłowy do edycji w draw.io: [cala_architektura_c4.drawio](docs/cala_architektura_c4.drawio)
