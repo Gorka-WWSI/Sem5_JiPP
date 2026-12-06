@@ -10,7 +10,7 @@ Z uwagi na brak modułu Wi-Fi w płytce micro:bit, komunikacja podzielona jest n
 
 ## Technologia
 
-* **Konsola gry:** BBC micro:bit (MicroPython) – logika gry, wybór ID gracza i wysyłka radiowa.
+* **Konsola gry:** BBC micro:bit, MakeCode(python) – logika gry, wybór ID gracza i wysyłka radiowa.
 * **Bramka prowadzącego:** micro:bit + skrypt pośredniczący (Python / Node.js) – odbiór pakietów radiowych i przesyłanie wyników do API.
 * **Backend i aplikacja webowa:** Next.js (Route Handlers + React) hostowane na platformie Vercel.
 * **Baza danych:** chmurowa baza PostgreSQL na platformie Neon (połączenie szyfrowane SQL / TLS).
