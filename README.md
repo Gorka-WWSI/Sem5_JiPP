@@ -13,3 +13,12 @@ Wszystkie rezultaty zapisane w bazie zasilają główną, globalną tablicę wyn
   # Krotki Schemat
   micro:bit (gra + LED) <--USB--> Przeglądarka (Web Serial API) <---> Next.js <---> PostgreSQL (Supabase)
   -----
+## Architektura systemu (C4)
+
+Plik źródłowy do edycji w draw.io: [cala_architektura_c4.drawio](docs/cala_architektura_c4.drawio)
+
+### Poziom 1 – System Context
+![Diagram C4 L1 - Context](<docs/c4-L1 - Context.png>)
+
+### Poziom 2 – Container
+![Diagram C4 L2 - Container](<docs/c4-L2 - Container.png>)
